@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000/jobs";
+const API_URL = "https://beep-job-feed-muun.onrender.com/jobs";
 
 const jobList = document.getElementById("jobList");
 const resultCount = document.getElementById("resultCount");
